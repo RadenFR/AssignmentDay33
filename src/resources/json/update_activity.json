@@ -1,0 +1,13 @@
+{
+  "sport_category_id": "300",
+  "city_id": 3172,
+  "title": "tester02",
+  "description": "*Bandung*",
+  "slot": 99,
+  "price": 100000,
+  "address": "Lanud, Kopo",
+  "activity_date": "2025-12-14",
+  "start_time": "09:00",
+  "end_time": "10:00",
+  "map_url":"https://maps.app.goo.gl/h1AV4bfB2cojJMxK7"
+}
